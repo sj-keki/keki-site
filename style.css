@@ -289,3 +289,13 @@ dialog { position: fixed; }
   height: 24px;
   flex: none;
 }
+
+.xmas-banner {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 0 auto 14px;
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}

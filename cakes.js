@@ -31,7 +31,7 @@ const CAKES = [
   {
     name: "순우유 딸기 케이크",
     price: 39000,
-    desc: "촉촉한 시트와 부드러운 생크림 위에 딸기를 가득 올린 클래식 케이크예요.",
+    desc: "100% 동물성 생크림에 딸기 한 통이 통째로! 촉촉한 시트와 어우러져 끝까지 깔끔하게 맛있어요..❤️",
     image: "images/strawberry.jpg",
     badge: "시즌",
     soldOut: false,
@@ -39,15 +39,15 @@ const CAKES = [
   {
     name: "요거트 샤인머스캣 케이크",
     price: 35000,
-    desc: "싱그러운 샤인머스캣을 켜켜이 채워 넣은 산뜻한 케이크예요.",
+    desc: "달콤한 샤인머스캣과 요거트의 완벽한 조합! 톡톡 터지는 과육을 켜켜이 아낌없이 채웠어요..💚",
     image: "images/shine-muscat.jpg",
     badge: "",
     soldOut: false,
   },
   {
     name: "치즈 케이크",
-    price: 38000,
-    desc: "케이크 설명",
+    price: 33000,
+    desc: "진하고 꾸덕한 치즈 풍미와 사르르 녹아내리는 생크림의 완벽한 조화! 눈 깜짝하면 한 판 뚝딱 비우게 되는 케이크..🤍",
     image: "images/cheese.png",
     badge: "NEW",
     soldOut: false,

@@ -44,7 +44,14 @@ const CAKES = [
     badge: "",
     soldOut: false,
   },
-
+  {
+    name: "치즈 케이크",
+    price: 38000,
+    desc: "케이크 설명",
+    image: "images/cheese.png",
+    badge: "NEW",
+    soldOut: false,
+  },
   /* ↓ 새 케이크는 여기에 추가하세요 (아래 줄의 앞쪽 // 를 지우고 내용만 바꾸면 돼요)
   {
     name: "새 케이크 이름",

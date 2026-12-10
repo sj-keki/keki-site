@@ -299,3 +299,18 @@ dialog { position: fixed; }
   border-radius: 22px;
   box-shadow: var(--shadow);
 }
+
+footer .biz {
+  margin: 16px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  max-width: 420px;
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+footer {
+  padding-left: 20px;
+  padding-right: 20px;
+}

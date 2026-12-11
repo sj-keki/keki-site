@@ -8,7 +8,7 @@ const STORE = {
   name: "Keki",            // ← 가게 이름으로 바꿔주세요
   tagline: "특별한 순간을, keki가 함께하겠습니다.",
   phone: "070-5228-0332",          // ← 전화번호 (하이픈 있어도 됩니다)
-  kakaoUrl: "https://pf.kakao.com/_xxxxxx",   // ← 카카오톡 채널 주소
+  kakaoUrl: "http://pf.kakao.com/_SxbteX/chat",   // ← 카카오톡 채널 주소
   instagramId: "your_instagram_id",           // ← 인스타그램 아이디 (@ 빼고)
   hours: "매일 10:00 – 22:00",      // ← 영업시간
   address: "경기도 수원시 영통구 센트럴파크로 6, 301동 지2층 118호(게이트 1번)",   // ← 매장 주소
